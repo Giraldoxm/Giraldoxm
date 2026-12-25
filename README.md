@@ -4,6 +4,7 @@ Hola, soy Santiago. Vivo en Florencia, Caquetá, estudio Ingeniería de Sistemas
 
 **Estoy disponible para proyectos y empleo.**
 
+<a href="https://santiagogiraldo.netlify.app"><img src="img/b-portafolio.svg" height="42" alt="Portafolio"></a>
 <a href="https://www.instagram.com/giraldo_xm/"><img src="img/b-instagram.svg" height="42" alt="Instagram"></a>
 <a href="https://www.mecanodo.com"><img src="img/b-mecanodo.svg" height="42" alt="Mecanodo"></a>
 
